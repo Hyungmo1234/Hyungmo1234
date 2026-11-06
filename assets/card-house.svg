@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="168" viewBox="0 0 520 168" role="img" aria-label="데일리하우스">
+  <rect x="10" y="8" width="500" height="152" rx="18" fill="#fbf8f3" stroke="#e2d9cc"/>
+  <text x="36" y="46" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" fill="#8d6840">03</text>
+  <text x="68" y="46" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12" letter-spacing="1.8" fill="#9a9186">MORNING</text>
+  <rect x="36" y="60" width="28" height="2" rx="1" fill="#e0c48a"/>
+  <path d="M468 40 H488 M478 32 L488 40 L478 48" fill="none" stroke="#8d6840" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="104" font-family="NanumMyeongjo, Batang, 'Apple Myungjo', 'Noto Serif CJK KR', Georgia, serif" font-size="30" fill="#1c1917">데일리하우스</text>
+  <text x="36" y="134" font-family="Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="15" fill="#6f675f">아침마다 부동산 뉴스</text>
+</svg>
