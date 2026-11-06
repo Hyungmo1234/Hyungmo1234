@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" aria-label="양형모. 만들고, 해부하고, 기록한다.">
+  <rect width="960" height="292" rx="22" fill="#1c2430"/>
+  <text x="56" y="58" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" letter-spacing="3.4" fill="#9aa8b8">FIELD NOTES</text>
+  <text x="904" y="58" text-anchor="end" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" letter-spacing="2.4" fill="#9aa8b8">SEOUL</text>
+  <text x="56" y="148" font-family="NanumMyeongjo, Batang, 'Apple Myungjo', 'Noto Serif CJK KR', Georgia, serif" font-size="68" fill="#f7f4ee">양형모</text>
+  <rect x="58" y="170" width="40" height="3" rx="1.5" fill="#e0c48a"/>
+  <text x="56" y="216" font-family="Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="22" fill="#d7e0ea">만들고, 해부하고, 기록한다.</text>
+  <text x="56" y="258" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" fill="#e0c48a">01</text>
+  <text x="86" y="258" font-family="Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="15" fill="#e7edf4">웹 7년</text>
+  <text x="220" y="258" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" fill="#e0c48a">02</text>
+  <text x="250" y="258" font-family="Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="15" fill="#e7edf4">API 솔루션 1년</text>
+  <text x="470" y="258" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" fill="#e0c48a">03</text>
+  <text x="500" y="258" font-family="Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" font-size="15" fill="#e7edf4">지금은 AI</text>
+</svg>

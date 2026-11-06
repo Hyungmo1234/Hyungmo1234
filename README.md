@@ -1,4 +1,4 @@
-<img src="./assets/desk.svg" alt="양형모 공부 노트. 만들고, 해부하고, 다음 날 아침에 적는다." width="100%">
+<img src="./assets/desk.svg" alt="양형모 만들고, 해부하고, 기록한다." width="100%">
 
 웹 개발자 7년과 api솔루션 1년, 
 지금은 **AI로 할 수 있는 모든 것을** 공부하고 있습니다.
