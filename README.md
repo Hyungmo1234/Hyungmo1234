@@ -12,11 +12,11 @@
 
 | 칸 | 지금 하는 일 | 기록 |
 |---|---|---|
-| 파이썬 | 자료형, 제어문, NumPy, pandas, Matplotlib | [261015python](https://github.com/Hyungmo1234/261015python) |
-| 수업 | 강의 녹음과 받아쓰기 | `lecture-kit` · 로컬 |
-| 기록 | 공부한 날을 노트로 남기고, 공부량이 있을 때만 push | [study-log](https://github.com/Hyungmo1234/261015python/blob/main/notes/study-log.md) |
-| Git | 명령이 손에 붙을 때까지 별도 저장소에서 반복 | [momosGitStudy](https://github.com/Hyungmo1234/momosGitStudy) |
+| 파이썬 | NumPy, pandas, Scikit-learn, XGBoost, PyTorch | [261015python](https://github.com/Hyungmo1234/261015python) |
+| 수강 | 강의 녹음 및 받아쓰기 | `lecture-kit` · 로컬 |
+| 공부 | 공부한 날을 노트로 남기고, 공부량이 있을 때만 push | [study-log](https://github.com/Hyungmo1234/261015python/blob/main/notes/study-log.md) |
 | 언어 | 영어·일본어를 매일 한 조각 | 아래 실험 일지 |
+| 개발 | 주 2회 무엇이든 개발 | [개인프로젝트 모음](https://hyungmo1234.github.io/)   |
 
 파이썬 연습은 `공부기록/YYYY-MM-DD/`에, 하루 요약은 `notes/`에 있습니다.
 
