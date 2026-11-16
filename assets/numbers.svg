@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-label="숫자로 보는 지금: 실거래 311만 건, 12개월 예측 MAE 38% 감소, 데일리하우스 21회 연속 발행, 숏츠 하루 6슬롯 자동 업로드">
+  <rect width="960" height="236" rx="22" fill="#1c2430"/>
+  <text x="56" y="52" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" letter-spacing="3.4" fill="#9aa8b8">BY THE NUMBERS</text>
+  <text x="904" y="52" text-anchor="end" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" letter-spacing="2.2" fill="#9aa8b8">2026-11-16</text>
+  <rect x="58" y="66" width="40" height="3" rx="1.5" fill="#e0c48a"/>
+  <g font-family="Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+    <text x="56" y="138" font-family="NanumMyeongjo, Batang, 'Apple Myungjo', 'Noto Serif CJK KR', Georgia, serif" font-size="44" fill="#f7f4ee">311만</text>
+    <text x="56" y="172" font-size="15" fill="#d7e0ea">서울·경기 실거래 정제·적재</text>
+    <text x="56" y="196" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12" fill="#e0c48a">PROPHECY</text>
+
+    <text x="282" y="138" font-family="NanumMyeongjo, Batang, 'Apple Myungjo', 'Noto Serif CJK KR', Georgia, serif" font-size="44" fill="#f7f4ee">−38%</text>
+    <text x="282" y="172" font-size="15" fill="#d7e0ea">12개월 예측 MAE, 기준선 대비</text>
+    <text x="282" y="196" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12" fill="#e0c48a">XGBOOST · TIME SPLIT</text>
+
+    <text x="526" y="138" font-family="NanumMyeongjo, Batang, 'Apple Myungjo', 'Noto Serif CJK KR', Georgia, serif" font-size="44" fill="#f7f4ee">21회</text>
+    <text x="526" y="172" font-size="15" fill="#d7e0ea">뉴스 브리핑 연속 자동 발행</text>
+    <text x="526" y="196" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12" fill="#e0c48a">DAILY HOUSE</text>
+
+    <text x="752" y="138" font-family="NanumMyeongjo, Batang, 'Apple Myungjo', 'Noto Serif CJK KR', Georgia, serif" font-size="44" fill="#f7f4ee">6슬롯</text>
+    <text x="752" y="172" font-size="15" fill="#d7e0ea">하루 숏츠 자동 업로드</text>
+    <text x="752" y="196" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12" fill="#e0c48a">GITHUB ACTIONS</text>
+  </g>
+</svg>
