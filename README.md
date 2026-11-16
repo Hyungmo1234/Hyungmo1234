@@ -46,7 +46,7 @@
 
 | 과목 | 실험 | 웹 | 저장소 |
 |---|---|---|---|
-| 부동산 AI | Prophecy. 공공 데이터로 아파트 가치·전망 | 로컬 | `prophecy` · 비공개 |
+| 부동산 AI | Prophecy. 공공 데이터로 아파트 가치·전망 | [웹](https://hyungmo1234.github.io/prophecy-link/) | `prophecy` · 비공개 |
 | 영어 | 매일하루영단어 | [앱](https://daily-english-hyungmo.fly.dev) · [YouTube](https://www.youtube.com/channel/UCIBCHpm-Y71wkQBVet9wXzw) | `daily-english` · 비공개 |
 | 일본어 | 매일하루일본어 | [앱](https://daily-nihongo-hyungmo.fly.dev) · [YouTube](https://www.youtube.com/channel/UC8TVY1GZN0MPReRj0iiXjIg) | `daily-nihongo` · 비공개 |
 | 뉴스 | 데일리하우스. 아침마다 부동산 뉴스 | [페이지](https://hyungmo1234.github.io/daily-house/) | [daily-house](https://github.com/Hyungmo1234/daily-house) |
@@ -62,7 +62,9 @@
 
 ### Prophecy · AI 부동산 인텔리전스 (비공개)
 
-<img src="assets/card-prophecy.svg" width="420" alt="Prophecy">
+<a href="https://hyungmo1234.github.io/prophecy-link/"><img src="assets/card-prophecy.svg" width="420" alt="Prophecy"></a>
+
+[웹 열기](https://hyungmo1234.github.io/prophecy-link/)
 
 - **문제.** 아파트 가격 정보는 흩어져 있고, "지금 얼마이고 앞으로 어떨까"를 근거와 함께 보여 주는 곳이 드뭅니다.
 - **접근.** 국토부 실거래·K-APT·청약홈·한국은행 ECOS·VWorld 입지를 RAW로 받아 검증·정제(CLEAN)한 뒤 PostgreSQL에 쌓고, 단지·월 중위가를 3·6·12개월 뒤로 예측합니다. 피처는 한 번에 하나씩 넣고 시간 분할로 기준선과 비교해, 효과가 없으면 근거를 남기고 뺍니다.
